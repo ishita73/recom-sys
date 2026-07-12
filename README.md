@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 🎬 CineMatch — Content-Based Movie Recommender
 
 A movie recommendation engine that suggests similar movies based on genres,
@@ -103,5 +103,3 @@ pipeline.
   scores
 - Deploy on Streamlit Community Cloud
 =======
-# recom-sys
->>>>>>> d93a12ff5b6db3572d05af172f18c11c1567c01d
