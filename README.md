@@ -1,5 +1,5 @@
 
-# 🎬 CineMatch — Content-Based Movie Recommender
+#Content Based Movie Recommender
 
 A movie recommendation engine that suggests similar movies based on genres,
 cast, crew, and keywords, using cosine similarity over the TMDB 5000 dataset.
